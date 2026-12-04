@@ -13,8 +13,9 @@ COMBUSTIBLES = {
     31: "BGNC"
 }
 
+# en diciembre 2026 cambio la url, anterior "https://sedeaplicaciones.minetur.gob.es/"
 URL_BASE = (
-    "https://sedeaplicaciones.minetur.gob.es/"
+    "https://energia.serviciosmin.gob.es/"
     "ServiciosRESTCarburantes/"
     "PreciosCarburantes/"
     "EstacionesTerrestres/"
