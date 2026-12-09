@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "ultimaGeneracion": "2026-12-09T11:08:58.480647+01:00",
-  "fechaDataset": "2026-12-09 11:08",
+  "ultimaGeneracion": "2026-12-09T12:54:17.326638+01:00",
+  "fechaDataset": "2026-12-09 12:54",
   "numeroEstaciones": 144,
   "estaciones": [
     {
@@ -21,7 +21,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.059,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -41,8 +41,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -63,7 +63,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.004,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -83,8 +83,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -104,8 +104,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.844,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -126,7 +126,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.999,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -147,7 +147,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.181,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -168,7 +168,7 @@
         "31": {
           "tipo": "BGNC",
           "precio": 2.054,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -189,7 +189,7 @@
         "31": {
           "tipo": "BGNC",
           "precio": 2.054,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -209,8 +209,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -230,8 +230,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -252,7 +252,7 @@
         "31": {
           "tipo": "BGNC",
           "precio": 2.004,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -272,8 +272,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -293,8 +293,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -315,12 +315,12 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.969,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         },
         "31": {
           "tipo": "BGNC",
           "precio": 1.969,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -341,7 +341,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.159,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -362,7 +362,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.159,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -383,7 +383,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.069,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -403,8 +403,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -424,8 +424,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.926,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.846,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -446,7 +446,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.299,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -467,7 +467,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.117,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -487,8 +487,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.926,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -509,7 +509,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.159,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -530,7 +530,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.064,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -551,7 +551,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.999,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -571,8 +571,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -593,7 +593,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.999,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -613,8 +613,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.926,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.846,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -635,7 +635,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.889,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -656,7 +656,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.048,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -677,7 +677,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.015,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -698,7 +698,7 @@
         "31": {
           "tipo": "BGNC",
           "precio": 2.079,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -719,7 +719,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.979,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -761,7 +761,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.969,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -782,7 +782,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -803,7 +803,7 @@
         "31": {
           "tipo": "BGNC",
           "precio": 2.154,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -823,8 +823,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -845,7 +845,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.099,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -866,7 +866,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.279,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -886,8 +886,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -908,7 +908,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.181,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -928,8 +928,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.926,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -950,7 +950,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.149,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -971,7 +971,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.159,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -992,7 +992,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.059,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1013,7 +1013,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.299,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1034,7 +1034,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.969,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1055,7 +1055,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.059,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1076,7 +1076,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.181,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1097,7 +1097,7 @@
         "31": {
           "tipo": "BGNC",
           "precio": 2.004,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1117,8 +1117,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1139,7 +1139,7 @@
         "31": {
           "tipo": "BGNC",
           "precio": 2.104,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1160,7 +1160,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.989,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1181,7 +1181,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.949,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1201,8 +1201,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1222,8 +1222,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1244,7 +1244,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.004,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1265,7 +1265,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.189,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1286,7 +1286,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.939,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1307,7 +1307,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.181,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1327,8 +1327,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1349,7 +1349,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.181,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1370,7 +1370,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.999,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1391,7 +1391,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.969,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1412,7 +1412,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.299,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1433,7 +1433,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.181,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1453,8 +1453,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1474,8 +1474,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1496,12 +1496,12 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.979,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         },
         "31": {
           "tipo": "BGNC",
           "precio": 1.979,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1522,7 +1522,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.059,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1542,8 +1542,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1563,8 +1563,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1606,7 +1606,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.299,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1627,7 +1627,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.149,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1648,7 +1648,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.149,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1669,7 +1669,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.299,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1690,7 +1690,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.999,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1711,7 +1711,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.299,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1732,7 +1732,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.149,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1753,7 +1753,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.899,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1774,7 +1774,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.998,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1795,7 +1795,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.299,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1816,7 +1816,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.299,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1837,7 +1837,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.299,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1858,7 +1858,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.299,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1879,7 +1879,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.989,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1921,7 +1921,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.899,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1942,7 +1942,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.899,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -1983,8 +1983,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.926,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.846,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2005,7 +2005,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.999,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2026,7 +2026,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.149,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2047,7 +2047,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.181,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2068,7 +2068,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.181,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2089,7 +2089,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.149,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2110,7 +2110,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.149,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2131,7 +2131,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.181,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2152,7 +2152,7 @@
         "31": {
           "tipo": "BGNC",
           "precio": 1.999,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2173,7 +2173,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.899,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2194,7 +2194,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.099,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2215,7 +2215,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.299,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2236,7 +2236,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.149,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2257,7 +2257,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.099,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2278,7 +2278,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.299,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2299,12 +2299,12 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.969,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         },
         "31": {
           "tipo": "BGNC",
           "precio": 1.969,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2345,8 +2345,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.926,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.846,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2366,8 +2366,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2388,7 +2388,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.844,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2408,8 +2408,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2430,7 +2430,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.181,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2451,12 +2451,12 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.979,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         },
         "31": {
           "tipo": "BGNC",
           "precio": 1.979,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2477,7 +2477,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.059,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2519,7 +2519,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.181,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2540,7 +2540,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.059,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2561,7 +2561,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.824,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2582,7 +2582,7 @@
         "31": {
           "tipo": "BGNC",
           "precio": 2.154,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2603,7 +2603,7 @@
         "31": {
           "tipo": "BGNC",
           "precio": 2.179,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2624,7 +2624,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.999,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2644,8 +2644,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2666,7 +2666,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.115,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2686,8 +2686,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2708,7 +2708,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.181,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2728,8 +2728,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2749,8 +2749,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2771,7 +2771,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.939,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2791,8 +2791,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2813,7 +2813,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.999,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2833,8 +2833,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2855,12 +2855,12 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.969,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         },
         "31": {
           "tipo": "BGNC",
           "precio": 1.969,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2881,7 +2881,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.999,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2902,7 +2902,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.999,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2923,7 +2923,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 2.159,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2943,8 +2943,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2964,8 +2964,8 @@
       "combustibles": {
         "31": {
           "tipo": "BGNC",
-          "precio": 1.904,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "precio": 1.824,
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -2986,7 +2986,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.999,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -3007,7 +3007,7 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.969,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -3028,12 +3028,12 @@
         "18": {
           "tipo": "GNC",
           "precio": 1.969,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         },
         "31": {
           "tipo": "BGNC",
           "precio": 1.969,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     },
@@ -3054,7 +3054,7 @@
         "31": {
           "tipo": "BGNC",
           "precio": 2.199,
-          "fechaActualizacion": "2026-12-09 11:08"
+          "fechaActualizacion": "2026-12-09 12:54"
         }
       }
     }
