@@ -131,16 +131,26 @@ def descargar_dataset(
         f"{id_combustible}"
     )
 
-    resultado = subprocess.run(
-        [
-            "curl",
-            "-L",
-            url
-        ],
-        capture_output=True,
-        text=True,
-        check=True
-    )
+    try:
+        resultado = subprocess.run(
+            [
+                "curl",
+                "-L",
+                "--retry", "5",
+                "--retry-delay", "10",
+                "--retry-all-errors",
+                url
+            ],
+            capture_output=True,
+            text=True,
+            check=True
+        )
+    except subprocess.CalledProcessError as e:
+        print("STDOUT:")
+        print(e.stdout)
+        print("STDERR:")
+        print(e.stderr)
+        raise
 
     return json.loads(
         resultado.stdout
